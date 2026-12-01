@@ -1,5 +1,7 @@
 {
   "theme": "dark",
+  "shellPath": "/bin/zsh",
+  "shellCommandPrefix": "eval \"$(mise activate zsh)\" && ",
   "packages": [
     "git:github.com/DietrichGebert/ponytail",
     "git:github.com/obra/superpowers",
